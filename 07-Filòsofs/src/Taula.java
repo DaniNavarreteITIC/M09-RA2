@@ -11,6 +11,7 @@ public class Taula {
             forquilles[i] = new Forquilla(i);
         }
 
+
         for (int i = 0; i < numFilosofs; i++) {
             comensals[i] = new Filosof("fil" + i);
             comensals[i].setForquillaEsquerra(forquilles[i]);
