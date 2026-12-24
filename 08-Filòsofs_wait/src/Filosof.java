@@ -68,7 +68,7 @@ public class Filosof extends Thread {
                 System.out.println(getName() + " té forquilles esq (" + forquillaEsquerra.getNumero() + 
                                    ") dreta (" + forquillaDreta.getNumero() + ") i gana:" + gana);
             } else {
-                // Si la dreta està ocupada, deixa l'esquerra, avisa i espera entre 0,5s i 1s
+               
                 synchronized (forquillaEsquerra) {
                     forquillaEsquerra.setPropietari(Forquilla.LLIURE);
                     forquillaEsquerra.notifyAll();
